@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://48cork.github.io/piano-profissional-br/sitemap.xml
